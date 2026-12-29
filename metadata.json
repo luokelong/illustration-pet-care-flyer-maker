@@ -1,0 +1,8 @@
+{
+  "name": "Illustration Pet Care Flyer Maker",
+  "description": "Customize headlines, services, pet illustrations & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
